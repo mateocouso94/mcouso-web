@@ -148,11 +148,12 @@ export const en: PageCopy = {
         'PowerShell and VMware PowerCLI',
         'vRealize Orchestrator at DXC',
         'Terraform: occasional use at DXC and, in the homelab, Cloudflare managed as code',
+        'Ansible in the homelab: both mini PCs described as code and verified with no changes (github.com/mateocouso94/homelab-ansible)',
         'Jenkins, GitLab CI/CD and GitHub Actions',
         'Prometheus, Grafana and Uptime Kuma in the homelab',
         'Automated backups and deployments with Restic and snapshots',
       ],
-      tags: ['PowerShell', 'PowerCLI', 'Terraform', 'Prometheus', 'Grafana'],
+      tags: ['PowerShell', 'PowerCLI', 'Terraform', 'Ansible', 'Prometheus', 'Grafana'],
     },
   ],
 
@@ -217,7 +218,7 @@ export const en: PageCopy = {
   labEyebrow: 'HOMELAB',
   labTitle: 'What I run at home.',
   labIntro:
-    "Two mini PCs running Debian 13. One handles DNS and DHCP with AdGuard Home and monitors everything with Prometheus, Grafana and Uptime Kuma. The other runs the containers, including this website. I use it to try things I can't break at work. The site reaches the Internet through Cloudflare Tunnel, with no ports open on the router, and it redeploys itself every time I push a change to GitHub. You can see the live service status at mcouso.es/en/status, and everything is backed up nightly to the other mini PC and to Backblaze B2, with a test restore every week. If the power or internet goes out at home, a Raspberry Pi in another home serves the site until the homelab is back.",
+    "Two mini PCs running Debian 13. One handles DNS and DHCP with AdGuard Home and monitors everything with Prometheus, Grafana and Uptime Kuma. The other runs the containers, including this website. I use it to try things I can't break at work. Both machines' configuration is described in Ansible and verified without changing anything. The site reaches the Internet through Cloudflare Tunnel, with no ports open on the router, and it redeploys itself every time I push a change to GitHub. You can see the live service status at mcouso.es/en/status, and everything is backed up nightly to the other mini PC and to Backblaze B2, with a test restore every week. If the power or internet goes out at home, a Raspberry Pi in another home serves the site until the homelab is back.",
   networkCaption: 'LOGICAL DIAGRAM · HOME NETWORK',
   networkNote: "Simplified diagram. I've left out IP addresses and the details of the remote network.",
   networkLabels: {
